@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": ["bonjour", "salut", "hello", "bonsoir","yo"],
+      "responses": ["Bonjour ! Comment puis-je vous aider aujourd'hui ?", "Salut ! En quoi puis-je vous assister ?"]
+    },
+    {
+      "tag": "mot_de_passe",
+      "patterns": ["mot de passe", "changer mot de passe", "oublié mot de passe", "reset password"],
+      "responses": ["Pour réinitialiser votre mot de passe, rendez-vous sur https://intranet.example/reset et suivez les instructions. Souhaitez-vous que j'ouvre un ticket si ça ne marche pas ?"]
+    },
+    {
+      "tag": "imprimante",
+      "patterns": ["imprimante", "imprimer", "problème imprimante", "impression"],
+      "responses": ["Vérifiez si l'imprimante est allumée et connectée au réseau. Avez-vous une erreur affichée ? Si besoin, je peux ouvrir un ticket pour le service technique."]
+    },
+    {
+      "tag": "messagerie",
+      "patterns": ["email", "messagerie", "mail", "boite mail"],
+      "responses": ["Avez-vous essayé de vous déconnecter/reconnecter ? Si le problème persiste, je peux créer un ticket pour l'équipe IT."]
+    },
+    {
+      "tag": "logiciel",
+      "patterns": ["installer", "installation", "logiciel", "application"],
+      "responses": ["Pour installer un logiciel, merci d'envoyer la demande via le formulaire portal.example/install ou je peux créer un ticket de demande d'installation."]
+    },
+    {
+      "tag": "remerciements",
+      "patterns": ["merci", "thank you", "tres bien"],
+      "responses": ["Avec plaisir 😊", "Heureux d'avoir aidé !"]
+    }
+  ]
+}

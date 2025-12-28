@@ -1,0 +1,13 @@
+transformers
+torch
+sqlite-utils
+psycopg2-binary
+python-dotenv
+flask
+flask-cors
+requests
+jira
+scikit-learn
+numpy
+pandas
+joblib
